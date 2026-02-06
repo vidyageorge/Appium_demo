@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Robot Framework
+results/
+*.html
+*.xml
+log.html
+report.html
+output.xml
+selenium-screenshot-*.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Test outputs
+screenshots/
+logs/
+
+# Appium
+.appium/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
